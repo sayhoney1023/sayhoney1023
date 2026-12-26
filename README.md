@@ -22,9 +22,9 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sayhoney1023&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sayhoney1023&theme=github" alt="GitHub 통계" />
+  <img width="39%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sayhoney1023&theme=github" alt="GitHub 통계" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sayhoney1023&theme=github_dark&exclude=jupyter%20notebook" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sayhoney1023&theme=github&exclude=jupyter%20notebook" alt="커밋에 많이 쓴 언어" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sayhoney1023&theme=github-dark-blue&border=3d444d" />
+  <img width="58%" src="https://streak-stats.demolab.com/?user=sayhoney1023&theme=default&border=e4e2e2&ring=0366d6&fire=0366d6&currStreakLabel=0366d6" alt="GitHub 기여 수와 연속 기록" />
 </picture>
